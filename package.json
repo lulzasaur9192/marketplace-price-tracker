@@ -1,0 +1,35 @@
+{
+  "name": "marketplace-price-tracker",
+  "version": "1.0.0",
+  "description": "Real-time price tracking for eBay, Amazon, Etsy, and 10+ marketplaces. Includes price alerts and webhooks.",
+  "main": "index.js",
+  "keywords": [
+    "price-tracker",
+    "marketplace",
+    "ebay",
+    "amazon",
+    "etsy",
+    "price-monitoring"
+  ],
+  "author": "lulzasaur9192",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lulzasaur9192/marketplace-price-tracker"
+  },
+  "bugs": {
+    "url": "https://github.com/lulzasaur9192/marketplace-price-tracker/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "scripts": {
+    "test": "jest"
+  }
+}
